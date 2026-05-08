@@ -154,12 +154,6 @@ The agent (`agent.py`) uses a structured GPT-4o call to generate valid RocketRid
 
 ---
 
-## 🤝 OSS Contributions
-
-As part of building this project, I identified and fixed bugs in the upstream RocketRide server:
-
-- **PR #X** — [Brief description of fix]
-- **PR #Y** — [Brief description of fix]
 
 ---
 

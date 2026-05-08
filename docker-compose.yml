@@ -1,0 +1,16 @@
+services:
+  rocketride-engine:
+    image: ghcr.io/rocketride-org/rocketride-engine:latest
+    ports:
+      - "5565:5565"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ROCKETRIDE_OPENAI_KEY=${ROCKETRIDE_OPENAI_KEY}
+      - OPENAI_ADMIN_KEY=${OPENAI_API_KEY}
+      - UVICORN_NO_SIGNAL_HANDLER=1
+    user: root
+    volumes:
+      - rocket_data:/opt/data
+
+volumes:
+  rocket_data:
